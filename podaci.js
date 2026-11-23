@@ -569,7 +569,7 @@ const POSLOVI = [
       "13.11.2026 sa kompetenz-entfeuchtung.at (karijera, „Unternehmen“, impresum) i evi.gv.at: na stranici Karriere piše „Wir sind immer auf der Suche nach zuverlässigen und engagierten Mitarbeitern (m/w/d), insbesondere Maler, Bodenleger und Trockenbauer … Ob mit Erfahrung in Sanierung, Trocknung oder Handwerk oder als motivierter Quereinsteiger“, a u formularu za prijavu postoji i „Sanierungsmitarbeiter/in“. Usluge: Leckortung, „Technische Trocknung“, buđ, sanacija, hitna služba 24/7. Firma je upisana u Firmenbuch 13.10.2026 (FN 688025b), jedini vlasnik i direktor je Wolfgang Baumann. Ranije je radila kao „Wolfgang Baumann e.U. Wasserschadensanierung“ (WKO). Radno vreme pon–čet 07:00–17:00.",
     napomena:
       "NOVA FIRMA, profil 1:1: tehničko sušenje, sanacija posle vode, buđ. Traženje curenja rade preko partnerskih firmi. Na karijernoj stranici izričito traže ljude za sanaciju, podove, suvi zid i molerske radove, a primaju i ljude iz drugih zanata — to je tačno njegovo Belfor iskustvo. Firma je mala i porodična (na stranici tima su samo Wolfgang i Anita Baumann), ali kaže da raste. Imena sa naših prostora nema. Najbolje pozvati Baumanna direktno pa poslati CV na office@. Prijava ide i preko formulara na sajtu.",
-    vecKontaktirano: false,
+    vecKontaktirano: true,
   },
   {
     id: "ifm-graz",
