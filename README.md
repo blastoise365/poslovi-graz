@@ -1,6 +1,6 @@
 # Poslovi — Graz
 
-Tri statičke čekliste. **Ništa se ne čuva na serveru** — kvačice žive samo u
+Četiri statičke čekliste. **Ništa se ne čuva na serveru** — kvačice žive samo u
 `localStorage` pretraživača onoga ko gleda stranicu, i svaka lista ima svoj ključ.
 
 | Lista | Putanja | Za koga |
@@ -8,13 +8,14 @@ Tri statičke čekliste. **Ništa se ne čuva na serveru** — kvačice žive sa
 | Sanacija šteta (voda/požar/buđ) | `/` | rođak sa Belfor iskustvom |
 | Osiguranje — Lehre i ulazni poslovi | `/versicherung/` | rođak koji tek završava školu |
 | PKA — Lehre u apoteci | `/pka/` | isti rođak, druga struka |
+| Buchhaltung, kancelarija, sekretarijat | `/buchhaltung/` | prijatelj rođaka (odrasla osoba, nemački ~B2) |
 
 Zajednički `stil.css` i `app.js`, svaka lista ima svoj `podaci.js`.
 
 ## Oznake na listi sanacija (14.10.2026)
 Na sanaciji umesto kućice svaka kartica ima tri dugmeta: **Prijavio se**, **Odbijen** i
 **Ne odgovara** (ovo poslednje pita za razlog, nije obavezan). `app.js` ih uključuje samo na
-stranici koja ima dugme `#kopiraj` — osiguranje i PKA i dalje imaju kućicu.
+stranici koja ima dugme `#kopiraj` (sanacija i buchhaltung) — osiguranje i PKA i dalje imaju kućicu.
 
 Oznake su i dalje samo u `localStorage`. Dugme **Kopiraj spisak** (tab „Završeno“) daje tekst
 tipa `Odbijen: DRYSTAR Österreich` — pri sledećem osvežavanju liste taj spisak se upiše u
@@ -38,10 +39,10 @@ Stranica koristi i par novih klasa u zajedničkom `stil.css` (`.napomene`, `.san
 Svi linkovi otvoreni, svi mejl domeni imaju MX zapis, kontakti upoređeni sa zvaničnim
 sajtovima firmi — rezultat stoji u polju `provereno` na svakoj kartici.
 
-**Linkovi ka `jobs.ams.at` se ne mogu automatski proveriti.** AMS-ova stranica se učitava
-JavaScript-om (svih 6 linkova vraća identičnu praznu ljusku od 19.839 bajtova), a njihov
-API traži prijavu. Link se otvori i kad oglas više ne postoji, pa sve što se oslanja samo
-na AMS — plate, „mesto rada Graz“ — nije potvrđeno i tako je i označeno u napomeni.
+**Linkovi ka `jobs.ams.at`:** običan download vraća praznu JavaScript ljusku, ali headless
+Chrome (`--dump-dom`, `--virtual-time-budget=20000`) prikaže ceo oglas — tako su AMS oglasi
+provereni 07.12.2026. Link se otvori i kad oglas više ne postoji; nestao oglas prikazuje
+„Fehlerseite – Nicht gefunden“.
 
 ## Lokalno
     ./pokreni.sh          # http://127.0.0.1:8765
@@ -52,9 +53,11 @@ Otvori odgovarajući `podaci.js`, kopiraj jedan `{ ... }` blok, izmeni polja.
 - `link: null` → nema oglasa, prikazuje "javiti se direktno"
 - `vecKontaktirano: true` → startuje u tabu "Završeno" (rođak je ne vidi u "Aktivno")
 - `status: "prijavio" | "odbijen" | "neodgovara"` (+ `razlog: "..."`) → isto, ali sa oznakom
-  (samo lista sanacija)
+  (sanacija i buchhaltung)
 - `preporuka: 1..5` → redosled sortiranja
-- `lehre: true` → LEHRE oznaka (samo lista za osiguranje)
+- `lehre: true` → LEHRE oznaka (osiguranje i buchhaltung)
+- `nivo: "bez iskustva" | "traži iskustvo" | "traži ispit"` → oznaka nivoa (samo buchhaltung)
+- `nemacki: "..."` → koliko nemačkog oglas traži; `⚠` na početku = traže više od B2 (samo buchhaltung)
 - `kontaktNas: { ime, uloga, email, telefon }` → oznaka "govori naš jezik?" (pretpostavka po imenu)
 - `kontaktAlt: "..."` → rezervni kontakt ili zvanična adresa firme
 - `provereno: "..."` → šta je 27.08.2026 upoređeno sa sajtom firme; prikazuje se

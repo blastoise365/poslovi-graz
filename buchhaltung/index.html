@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buchhaltung i kancelarija — Graz i okolina</title>
+<link rel="stylesheet" href="../stil.css">
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Buchhaltung, kancelarija i sekretarijat — Graz i okolina</h1>
+  <p>Na dnu svake kartice su dugmad <strong>Prijavio se</strong>, <strong>Odbijen</strong> i
+    <strong>Ne odgovara</strong> — klik prebacuje firmu u „Završeno“, drugi klik na isto dugme je vraća.</p>
+</header>
+
+<details class="izvori">
+  <summary>Gde je traženo i šta treba znati</summary>
+  <p><strong>Pretraženo 07.12.2026:</strong>
+    <a href="https://jobs.ams.at/" target="_blank" rel="noopener">AMS „alle jobs“</a>,
+    <a href="https://www.willhaben.at/jobs/" target="_blank" rel="noopener">willhaben</a> i
+    <a href="https://www.karriere.at/" target="_blank" rel="noopener">karriere.at</a> — Buchhaltung,
+    Lohnverrechnung, Fakturierung, Bürokauffrau/-mann, Sekretariat, Assistenz, Empfang i Sachbearbeitung,
+    za Graz i ~30 km okolo. Svaki oglas je otvoren i pročitan tog dana. StepStone i Indeed ovaj put
+    nisu pretraženi.</p>
+  <p><strong>Oznaka nivoa</strong> na svakoj kartici: <em>bez iskustva</em> (primaju početnike ili
+    Quereinsteiger-e), <em>traži iskustvo</em>, <em>traži ispit</em> (Buchhalter-, Bilanzbuchhalter- ili
+    Personalverrechner-ispit) i <em>LEHRE</em>. Lehre je rangirana niže jer je kandidat odrasla osoba.</p>
+  <p><strong>Nemački:</strong> u redu „Nemački“ stoji šta oglas traži. Znak ⚠ znači da traže „sehr gute“,
+    „perfekte“, „fließende“ ili C1 nemački — sa B2 je to teže, ali ne i nemoguće; takvi oglasi su niže.</p>
+  <p><strong>AMS-PV</strong> (AMS Personalvorauswahl): prijava ne ide firmi, nego savetniku AMS-a čije ime
+    stoji na kartici, i obavezno sa brojem oglasa (Auftragsnummer) u naslovu mejla. AMS onda šalje CV firmi.</p>
+  <p><strong>Oznaka „govori naš jezik?“</strong> znači da mi ime osobe zvuči sa naših prostora.
+    To je pretpostavka po imenu i <strong>nije potvrđeno</strong>.</p>
+</details>
+
+<div class="tabs" role="tablist">
+  <button role="tab" id="tab-aktivno" aria-selected="true">Aktivno <span class="count" id="c-aktivno"></span></button>
+  <button role="tab" id="tab-zavrseno" aria-selected="false">Završeno <span class="count" id="c-zavrseno"></span></button>
+</div>
+
+<div class="toolbar">
+  <input id="q" type="search" placeholder="Pretraga (firma, pozicija, mesto)…">
+  <select id="sort">
+    <option value="preporuka">Sortiraj: preporuka</option>
+    <option value="firma">Sortiraj: naziv firme</option>
+    <option value="lehre">Sortiraj: prvo Lehre</option>
+  </select>
+  <button id="kopiraj" hidden>Kopiraj spisak</button>
+  <button id="reset" hidden>Poništi moje oznake</button>
+</div>
+<textarea id="spisak" readonly hidden aria-label="Spisak oznaka"></textarea>
+
+<div id="lista"></div>
+
+<footer>
+  <h2>Kako je napravljen redosled</h2>
+  <p>
+    kununu ne dozvoljava automatsko čitanje ocena, pa ovde <strong>nema izmišljenih brojeva</strong>.
+    Svaka kartica ima dugme <em>kununu ↗</em> — jedan klik i vidi se prava ocena poslodavca.
+    Zvezdice su moje rangiranje po: da li primaju nekoga bez iskustva, koliko dobar nemački traže,
+    da li postoji ime osobe kojoj se piše i po udaljenosti od Graza.
+  </p>
+  <p>
+    Podaci prikupljeni 07.12.2026. Ništa se ne čuva na serveru — oznake ostaju samo u ovom
+    pretraživaču, na ovom uređaju. Zato pre sledećeg osvežavanja liste u „Završeno“ klikni
+    <em>Kopiraj spisak</em> i pošalji taj tekst: oznake tada postaju trajne, a te firme se ne vraćaju
+    u pretragu.
+  </p>
+</footer>
+
+<p class="drugi">Druge liste: <a href="../">sanacija šteta</a> ·
+  <a href="../versicherung/">osiguranje (Lehre i ulazne pozicije)</a> ·
+  <a href="../pka/">PKA — Lehre u apoteci</a></p>
+
+</div>
+
+<script src="podaci.js"></script>
+<script src="../app.js"></script>
+</body>
+</html>

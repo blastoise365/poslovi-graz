@@ -48,6 +48,7 @@ function kartica(p){
   if (p.adresa)  d.push(["Adresa", esc(p.adresa)]);
   if (p.plata)   d.push(["Plata", esc(p.plata)]);
   if (p.pocetak) d.push(["Početak", esc(p.pocetak)]);
+  if (p.nemacki) d.push(["Nemački", esc(p.nemacki)]);
 
   return `
   <div class="card${done ? " done" : ""}">
@@ -61,6 +62,7 @@ function kartica(p){
         <span class="badge" title="Moje rangiranje, vidi objašnjenje na dnu">${zvez(p.preporuka)}</span>
         <span class="badge ok">${esc(p.udaljenost)}</span>
         ${p.lehre ? '<span class="badge lehre">LEHRE</span>' : ""}
+        ${p.nivo ? `<span class="badge">${esc(p.nivo)}</span>` : ""}
         ${p.kontaktNas ? '<span class="badge nas">govori naš jezik?</span>' : ""}
         ${p.link ? "" : '<span class="badge warn">Nema oglasa — javiti se direktno</span>'}
       </div>
