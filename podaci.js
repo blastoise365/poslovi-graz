@@ -1,12 +1,11 @@
 // Lista firmi i oglasa — sanacija šteta (voda / požar / buđ) u Grazu i okolini (~30 km).
-// Podaci prikupljeni 27.08.2026, osveženi 14.10.2026 i 13.11.2026. Telefoni i adrese se menjaju — proveriti pre kontakta.
+// Podaci prikupljeni 27.08.2026, osveženi 14.10.2026, 13.11.2026 i 07.12.2026. Telefoni i adrese se menjaju — proveriti pre kontakta.
 //
-// PROVERENO 13.11.2026: svi oglasi ponovo otvoreni, kontakti upoređeni sa zvaničnim sajtovima
+// PROVERENO 07.12.2026: svi oglasi ponovo otvoreni, kontakti upoređeni sa zvaničnim sajtovima
 // firmi (stranice tima i filijala, impresum). Šta je potvrđeno stoji u polju "provereno".
-// PAŽNJA na AMS linkove (jobs.ams.at): ta stranica se učitava JavaScript-om, pa se sadržaj
-// oglasa ne može automatski proveriti — link se otvori i kad oglas više ne postoji. Sve što
-// se oslanja SAMO na AMS (plate, „mesto rada Graz") nije potvrđeno i to je izričito rečeno
-// u napomeni. Prvo pozvati telefonom pre nego što se piše prijava.
+// AMS linkovi (jobs.ams.at): stranica se učitava JavaScript-om i otvori se i kad oglas više
+// ne postoji. Od 07.12.2026 AMS oglasi se otvaraju u pravom pretraživaču i čitaju do kraja,
+// pa su AMS podaci sa tim datumom potvrđeni. Prvo pozvati telefonom pre nego što se piše prijava.
 //
 // Kako dodati firmu: kopiraj jedan blok {...} i izmeni polja.
 // vecKontaktirano: true  -> stavka startuje u tabu "Završeno" i rođak je ne vidi u "Aktivno".
@@ -31,7 +30,7 @@ const POSLOVI = [
     preporuka: 4,
     kununu: "https://www.kununu.com/at/search?q=Mibag+Sanierungs",
     provereno:
-      "13.11.2026 sa mibag.at/jobs i mibag.at/standort/graz: NESTALO — filijala Graz više nema nijedan otvoren oglas („Aktuell sind keine Jobs für diesen Standort ausgeschrieben“); Allrounder, Bodenleger, Fliesenleger i Maler sada se traže samo za druge filijale (Imst, Sierning, Linz, St. Pölten, Villach, Wolkersdorf). Ostaje inicijativna prijava (mibag.at/jobs/initiativbewerbung). Richard Birkl (birkl@mibag.at, +43 664 8476911), zamenik Mario Veit (+43 664 8476997) i adresa Auwiesenweg 6 — bez promena.",
+      "07.12.2026: bez promena — za Graz i dalje nema oglasa (sajt, willhaben, AMS, karriere.at); Birkl, Veit i adresa isti. — 13.11.2026 sa mibag.at/jobs i mibag.at/standort/graz: NESTALO — filijala Graz više nema nijedan otvoren oglas („Aktuell sind keine Jobs für diesen Standort ausgeschrieben“); Allrounder, Bodenleger, Fliesenleger i Maler sada se traže samo za druge filijale (Imst, Sierning, Linz, St. Pölten, Villach, Wolkersdorf). Ostaje inicijativna prijava (mibag.at/jobs/initiativbewerbung). Richard Birkl (birkl@mibag.at, +43 664 8476911), zamenik Mario Veit (+43 664 8476997) i adresa Auwiesenweg 6 — bez promena.",
     napomena:
       "Velika austrijska firma za sanaciju šteta, filijala u Grazu. Oglasa za Graz trenutno NEMA (14.10. ih je bilo pet) — ide se inicijativnom prijavom, ali imamo ime i mobilni šefa filijale: zvati direktno njega, ne centralu, i pitati da li traže nekoga za sanaciju ili sušenje. Centrala Graz: +43 316 426988, info.graz@mibag.at. Ako Birkl ne odgovara, zamenik je Mario Veit (+43/664/8476997, veit@mibag.at). Traže dobar nemački. Među 11 ljudi u filijali Graz nema imena sa naših prostora. Orijentir za platu: MIBAG za Bodenleger u Sierningu (Gornja Austrija) nudi 3.300 € bruto mesečno.",
     vecKontaktirano: false,
@@ -50,7 +49,7 @@ const POSLOVI = [
     preporuka: 5,
     kununu: "https://www.kununu.com/at/search?q=TSD+Sanierung",
     provereno:
-      "13.11.2026 sa tsd.at (oglasi, stranica filijale Graz): sva tri oglasa za Graz i dalje otvorena. NOVO: na sajtu sada stoje mesečne plate — Trocknungsmonteur 3.165 €, Bodenleger 3.070 €, Bautechniker 3.595 € bruto („Gehalt: 3.165,00 €/Monat“, uz „Überzahlung je nach Qualifikation“). Trocknungsmonteur i Bautechniker sada važe do 31.03.2027, Bodenleger i dalje do 31.12.2026. NOVO: sekretarica za Graz je Elke Flachberger (office@tsd.at, +43 662 48 08 44). Miroslav Stojakovic, mobilni +43 664 88 44 08 51, graz@tsd.at i Plabutscherstraße 18 — bez promena.",
+      "07.12.2026: sva tri oglasa za Graz i dalje otvorena, iste plate i rokovi. Oglas za Bodenleger stoji i na AMS-u (min. 16,30 €/h, prijava na graz@tsd.at) — satnica sa AMS-a je time potvrđena. Kontakti isti. — 13.11.2026 sa tsd.at (oglasi, stranica filijale Graz): sva tri oglasa za Graz i dalje otvorena. NOVO: na sajtu sada stoje mesečne plate — Trocknungsmonteur 3.165 €, Bodenleger 3.070 €, Bautechniker 3.595 € bruto („Gehalt: 3.165,00 €/Monat“, uz „Überzahlung je nach Qualifikation“). Trocknungsmonteur i Bautechniker sada važe do 31.03.2027, Bodenleger i dalje do 31.12.2026. NOVO: sekretarica za Graz je Elke Flachberger (office@tsd.at, +43 662 48 08 44). Miroslav Stojakovic, mobilni +43 664 88 44 08 51, graz@tsd.at i Plabutscherstraße 18 — bez promena.",
     napomena:
       "Identičan profil kao Belfor (požar + voda od 1991), 7 lokacija, preko 100 zaposlenih. Trocknungsmonteur u Grazu je tačno njegov posao: „Auf- und Abbau der Trocknungen bei unseren Wasserschäden und Brandschäden“ — zanat (instalater ili električar) je prednost, ali nije uslov. ŠEF FILIJALE JE MIROSLAV STOJAKOVIC — po imenu verovatno naš čovek: zvati njega direktno na mobilni. Prijava pisano na graz@tsd.at ili stojakovic@tsd.at. Traže nemački „in Wort und Schrift“. Druga dva oglasa (Bodenleger, Bautechniker): tsd.at/tsd-jobangebote.",
     status: "prijavio",
@@ -70,7 +69,7 @@ const POSLOVI = [
     preporuka: 5,
     kununu: "https://www.kununu.com/at/search?q=Polygon+Austria",
     provereno:
-      "13.11.2026 sa polygongroup.com i karriere.at: oba oglasa (Allrounder „Mindestgehalt EUR 2.900,00 brutto“, Projektleiter min. 3.000 €, mesto rada „ganz Österreich“ uključujući Graz) i dalje na sajtu firme. Oglas agencije PMC na karriere.at je istekao („Abgelaufen“). Petra Bekavac: na sajtu sada stoji samo +43 699 15 95 90 52. NIJE POTVRĐENO: Robert Tropper i adresa u Frohnleiten-u — sajt sada navodi samo centralu u Wr. Neudorf-u.",
+      "07.12.2026: Allrounder (min. 2.900 €) i Projektleiter (min. 3.000 €) i dalje stoje, sada kao PDF. Novi oglasi (GWH-Installateur, Leckortung, Niederlassungsleitung) nisu u blizini Graza. Bekavac ista; Tropper i adresa u Frohnleiten-u i dalje nepotvrđeni. — 13.11.2026 sa polygongroup.com i karriere.at: oba oglasa (Allrounder „Mindestgehalt EUR 2.900,00 brutto“, Projektleiter min. 3.000 €, mesto rada „ganz Österreich“ uključujući Graz) i dalje na sajtu firme. Oglas agencije PMC na karriere.at je istekao („Abgelaufen“). Petra Bekavac: na sajtu sada stoji samo +43 699 15 95 90 52. NIJE POTVRĐENO: Robert Tropper i adresa u Frohnleiten-u — sajt sada navodi samo centralu u Wr. Neudorf-u.",
     napomena:
       "Direktan konkurent Belfor-u — internacionalna grupa (18 zemalja), preko 100 zaposlenih u Austriji. Allrounder oglas je njegov posao: među zadacima su Leckortung, demontaža i rušenje, suvi zid; „Eine abgeschlossene Lehre ist wünschenswert, aber kein Muss“. Traže dobar nemački za razgovor sa mušterijama. Najbolje prvo pozvati Petru Bekavac (HR, po imenu verovatno govori naš jezik), reći da je u pitanju filijala Graz/Frohnleiten, pa poslati prijavu na hr.austria@polygongroup.com — tako se zaobilazi agencija PMC sa karriere.at (koja prima prijave samo preko svog portala). Filijala „Graz“ je fizički u Frohnleiten-u, ~25 km severno; šef je Robert Tropper.",
     vecKontaktirano: false,
@@ -79,10 +78,10 @@ const POSLOVI = [
     id: "sms-graz",
     firma: "SMS Austria GmbH (SMS Group)",
     pozicija: "Inicijativna prijava — Trocknungstechniker / Sanierungstechniker, Graz (oglas za Tischler-a uklonjen)",
-    link: "https://www.sms-teampower.com/at/career/",
+    link: "https://sms-teampower.com/jobs/",
     kontakt: "Harald Perko — šef filijale Graz",
     kontaktNas: { ime: "Davor Pusic, Velid Suvic", uloga: "tehničari za sušenje u filijali Graz — kolege, bez direktnog kontakta" },
-    kontaktAlt: "Prijava telefonom (centralna linija za prijave, pon–pet 08–18): +43 664 80390538 · karriere@sms-teampower.com · zamenik šefa filijale: Florian Krainer (veštak za buđ)",
+    kontaktAlt: "Prijava telefonom (centralna linija za prijave, pon–pet 08–12): +43 664 80390538 · karriere@sms-group.at · zamenik šefa filijale: Florian Krainer (veštak za buđ)",
     email: "graz@sms-group.at",
     telefon: "+43 316 271 548",
     adresa: "Johann-Strauß-Gasse 15, 8010 Graz",
@@ -90,16 +89,16 @@ const POSLOVI = [
     preporuka: 4,
     kununu: "https://www.kununu.com/at/search?q=SMS+Austria",
     provereno:
-      "13.11.2026 sa sms-teampower.com i sms-group.at/locations/graz: NESTALO — oglas za Tischler-a u Grazu je uklonjen (link vraća 404), a ni stari oglas za Leibnitz više nije na listi. Jedini novi oglas za Graz je Projektleiter (28.10.2026), traži „verhandlungssichere Deutsch-Kenntnisse“ — nije za njega. Harald Perko, +43 316 271 548, graz@sms-group.at, Johann-Strauß-Gasse 15 i ekipa za sušenje (Davor Pusic, Velid Suvic) — bez promena.",
+      "07.12.2026 sa sms-teampower.com/jobs i sms-group.at: stara Karriere adresa sada vodi na početnu stranu, spisak oglasa je na sms-teampower.com/jobs. Za Graz i dalje samo Projektleitung. PROMENJENO: prijave na karriere@sms-group.at (ne više karriere@sms-teampower.com), linija za prijave +43 664 80390538 radi pon–pet 08–12. Perko i ekipa za sušenje (Pusic, Suvic) — bez promena. — 13.11.2026 sa sms-teampower.com i sms-group.at/locations/graz: NESTALO — oglas za Tischler-a u Grazu je uklonjen (link vraća 404), a ni stari oglas za Leibnitz više nije na listi. Jedini novi oglas za Graz je Projektleiter (28.10.2026), traži „verhandlungssichere Deutsch-Kenntnisse“ — nije za njega. Harald Perko, +43 316 271 548, graz@sms-group.at, Johann-Strauß-Gasse 15 i ekipa za sušenje (Davor Pusic, Velid Suvic) — bez promena.",
     napomena:
-      "Od 2005. specijalizovani za kompletnu sanaciju šteta u Štajerskoj (voda, požar, leckortung, suvi led, buđ). Oglas za Tischler-a u Grazu je skinut; za Graz sada stoji samo Projektleiter, koji traži odličan nemački — nije za njega. U ekipi za sušenje u Grazu rade Davor Pusic i Velid Suvic — po imenima verovatno naši, pa bi tu radio sa ljudima koji govore naš jezik. Zvati Perka, pitati da li im treba još jedan Trocknungstechniker u Grazu, pa poslati inicijativnu prijavu na karriere@sms-teampower.com.",
+      "Od 2005. specijalizovani za kompletnu sanaciju šteta u Štajerskoj (voda, požar, leckortung, suvi led, buđ). Oglas za Tischler-a u Grazu je skinut; za Graz sada stoji samo Projektleiter, koji traži odličan nemački — nije za njega. U ekipi za sušenje u Grazu rade Davor Pusic i Velid Suvic — po imenima verovatno naši, pa bi tu radio sa ljudima koji govore naš jezik. Zvati Perka, pitati da li im treba još jedan Trocknungstechniker u Grazu, pa poslati inicijativnu prijavu na karriere@sms-group.at.",
     vecKontaktirano: false,
   },
   {
     id: "profimax-lieboch",
     firma: "PM Trocknungs und Sanierungs GmbH „Profi MAX“",
-    pozicija: "Montagetischler · Fliesenleger — Graz/Graz-Umgebung (2.906,40 € bruto) · Leckortungstechniker, sve filijale (2.207,08 € + Überzahlung)",
-    link: "https://www.profi-max.at/de/service/jobs/",
+    pozicija: "Graz/Lieboch: Trocknungs-/Entfeuchtungstechniker (2.825,09 € + Überzahlung) · Sanierungstechniker (willhaben, do 26.01.2027) · Montagetischler · Fliesenleger · Maler (2.906,40 €) · Maurer",
+    link: "https://www.profi-max.at/de/jobs/detail/trocknungs-entfeuchtungstechniker-mwd-1",
     kontakt: "Kevin Wondrak — projektni vođa, Lieboch (šef filijale nije objavljen)",
     kontaktNas: { ime: "Miroslav Micic", uloga: "projektni vođa za kanalizaciju i Leckortung (filijala nije navedena)", email: "micic@profi-max.at", telefon: "0664 78977314" },
     kontaktAlt: "Prijave za sve oglase: office@profi-max.at · kancelarija Lieboch: graz.office@profi-max.at (Karin Braunstein 0720/700 828 73, Nicole Kalcher 0720/700 828 74) · projektni vođa Lieboch: Daniel Moser 0676/73 38 094 · centrala: +43 720 700828",
@@ -107,30 +106,30 @@ const POSLOVI = [
     telefon: "0676 55 31 064",
     adresa: "Industriestraße West 6, 8501 Lieboch (centrala firme: Hauptplatz 6, 8291 Burgau)",
     udaljenost: "~15 km",
-    preporuka: 4,
+    preporuka: 5,
     kununu: "https://www.kununu.com/at/search?q=Profi+Max+Trocknung",
     provereno:
-      "13.11.2026 sa profi-max.at (jobs, tim, filijala Lieboch): PROMENJENO — Richard Wagner i Goran Skvorc više nisu na sajtu; u Lieboch-u su navedeni samo projektni vođe Kevin Wondrak i Daniel Moser i kancelarija (graz.office@profi-max.at). NESTALO: oglas za Sanierungs-/Entfeuchtungstechniker u Lieboch-u. Leckortungstechniker je sada za „Alle Standorte“, plata „EUR 2.207,08 … Überzahlungsbereitschaft“ — cifre 3.200 € više nema. NOVO: Montagetischler i Fliesenleger za „Graz, Graz-Umgebung“, „Gehalt EUR 2.906,40“; oba traže završen zanat. Prijave za sve na office@profi-max.at. Miroslav Micic je sada „Projektleitung Kanal- und Leckortungstechnik“.",
+      "07.12.2026 sa profi-max.at (jobs, tim, filijala Lieboch) i willhaben-a: NOVO — oglas „Trocknungs-/Entfeuchtungstechniker (m/w/d)“ za „Graz, Graz-Umgebung“ (8501 Lieboch), „Gehalt EUR 2.825,09 · Überzahlungsbereitschaft, Diäten, Zulagen“: montaža i demontaža uređaja za sušenje, merenja, sanacija posle vode; traži završen zanat, „vorzugsweise Trocknungsmonteur“, iskustvo u sušenju objekata je prednost. NOVO na willhaben-u (objavljen 04.12.2026, važi do 26.01.2027): „SanierungstechnikerIn (Entfeuchtungstechniker, Maler, Maurer)“, Lieboch, min. 2.624,41 € bruto + Überzahlung, prijave na graz.office@profi-max.at. Takođe novo: Maler (2.906,40 €) i Maurer (2.624,41 €); Montagetischler i Fliesenleger i dalje stoje. PROMENJENO: Leckortungstechniker sada samo za Eisenstadt (Siegendorf). Kontakti (Wondrak, Moser, Braunstein, Kalcher, Micic) i adresa — bez promena. — 13.11.2026 sa profi-max.at (jobs, tim, filijala Lieboch): PROMENJENO — Richard Wagner i Goran Skvorc više nisu na sajtu; u Lieboch-u su navedeni samo projektni vođe Kevin Wondrak i Daniel Moser i kancelarija (graz.office@profi-max.at). NESTALO: oglas za Sanierungs-/Entfeuchtungstechniker u Lieboch-u. Leckortungstechniker je sada za „Alle Standorte“, plata „EUR 2.207,08 … Überzahlungsbereitschaft“ — cifre 3.200 € više nema. NOVO: Montagetischler i Fliesenleger za „Graz, Graz-Umgebung“, „Gehalt EUR 2.906,40“; oba traže završen zanat. Prijave za sve na office@profi-max.at. Miroslav Micic je sada „Projektleitung Kanal- und Leckortungstechnik“.",
     napomena:
-      "Preko 110 zaposlenih, 6 lokacija; sušenje i odvlaživanje kao kod Belfora. Oglas za Sanierungs-/Entfeuchtungstechniker u Lieboch-u je skinut. Za Graz i okolinu sada stoje Montagetischler i Fliesenleger (2.906,40 € bruto + dnevnice i dodaci), ali oba traže završen zanat; Leckortungstechniker (traženje curenja) važi za sve filijale, po KV-u od 2.207,08 € uz Überzahlung. Goran Skvorc i šef filijale Wagner više nisu na sajtu. Za razgovor na našem jeziku: Miroslav Micic (projektni vođa za kanalizaciju i Leckortung, 0664 78977314) — pitati ga da li u Lieboch-u traže nekoga za Leckortung ili sušenje. Projektni vođe u Lieboch-u: Kevin Wondrak (0676 55 31 064), Daniel Moser (0676 73 38 094). Prijave za sve oglase na office@profi-max.at.",
+      "Preko 110 zaposlenih, 6 lokacija; sušenje i odvlaživanje kao kod Belfora. PONOVO TRAŽE TAČNO NJEGOV POSAO: od decembra stoji oglas za Trocknungs-/Entfeuchtungstechniker u Lieboch-u (2.825,09 € bruto + Überzahlung, dnevnice, dodaci) — montaža i demontaža sušača posle vode. Traže završen zanat, „poželjno Trocknungsmonteur“ — Belfor iskustvo u sušenju treba istaći odmah na početku. Na willhaben-u je i zbirni oglas za Sanierungstechniker (do 26.01.2027) — kontakt u oglasu je Mario Führer, prijava na graz.office@profi-max.at (ne office@). Leckortung je sada samo u Eisenstadt-u, ne u Grazu. Za razgovor na našem jeziku: Miroslav Micic (projektni vođa za kanalizaciju i Leckortung, 0664 78977314) — pitati ga da li u Lieboch-u traže nekoga za Leckortung ili sušenje. Projektni vođe u Lieboch-u: Kevin Wondrak (0676 55 31 064), Daniel Moser (0676 73 38 094). Prijave za sve oglase na office@profi-max.at.",
     vecKontaktirano: false,
   },
   {
     id: "pleinimmo-graz",
     firma: "Pleinimmo GmbH",
-    pozicija: "Fliesenleger_in / Allrounder_in — sanacije stanova, Graz i Štajerska (19,99 €/h bruto)",
-    link: "https://jobs.ams.at/public/emps/jobs/c412a2c0-1175-3da6-8d0b-3f83cd106077",
+    pozicija: "Allrounder:in im Bau- und Sanierungsbereich, Graz i okolina (3.271,35 € bruto/mes., zanat nije obavezan) · Facharbeiter:in Trockenbau (od 19,99 €/h, 4-dnevna nedelja)",
+    link: "https://jobs.ams.at/public/emps/jobs/cbc9af0f-15d2-34d4-8499-36b526e1d765",
     kontakt: "Dipl.-Ing. Niklas Pleunik — osnivač i direktor",
     email: "office@pleinimmo.at",
-    telefon: "+43 664 1820058",
-    adresa: "Rösselmühlgasse 15/5, 8020 Graz",
+    telefon: "+43 664 182 00 85",
+    adresa: "Körösistraße 17, 8010 Graz",
     udaljenost: "Graz",
-    preporuka: 3,
+    preporuka: 4,
     kununu: "https://www.kununu.com/at/search?q=Pleinimmo",
     provereno:
-      "13.11.2026 sa pleinimmo.at (impresum, „Über uns“, kontakt): Dipl.-Ing. Niklas Pleunik, Rösselmühlgasse 15/5, +43 664 1820058 i office@pleinimmo.at — bez promena. Firma i dalje nema Karriere stranicu, na karriere.at nema oglasa; AMS oglas se ne može automatski proveriti (stranica se učitava JavaScript-om) — nepotvrđeno.",
+      "07.12.2026 sa AMS-a (oglasi otvoreni u pretraživaču, ceo sadržaj pročitan) i pleinimmo.at (impresum, kontakt): STARI OGLAS NESTAO („Fehlerseite – Nicht gefunden“). NOVO: „Allrounder:in im Bau- und Sanierungsbereich“, region Graz-Umgebung, 40 h, „Bruttogehalt bei Vollzeit: 3.271,35 €“, ažuriran 04.12.2026 — rušenje, suvi zid, unutrašnji radovi, pločice/podovi, molerski radovi, vrata; „abgeschlossene Ausbildung ist nicht erforderlich“, ali traže „mehrjährige Erfahrung im Bau- oder Sanierungsbereich“, vozačku B i nemački „in Wort und Schrift“. NOVO: „Facharbeiter:in Trockenbau“, min. 19,99 €/h, 4-dnevna nedelja, Lehre ili višegodišnje iskustvo u suvom zidu. ISPRAVLJENO: adresa je sada Körösistraße 17, 8010 Graz, a telefon +43 664 182 00 85 (u listi su ranije bile zamenjene dve cifre). Niklas Pleunik i office@pleinimmo.at — bez promena. — 13.11.2026 sa pleinimmo.at (impresum, „Über uns“, kontakt): Dipl.-Ing. Niklas Pleunik, Rösselmühlgasse 15/5, +43 664 1820058 i office@pleinimmo.at — bez promena. Firma i dalje nema Karriere stranicu, na karriere.at nema oglasa; AMS oglas se ne može automatski proveriti (stranica se učitava JavaScript-om) — nepotvrđeno.",
     napomena:
-      "Nađeno preko AMS-a, nije bilo ni na jednom drugom portalu — i sajt firme nema Karriere stranicu, pa je oglas nepotvrđen. Najavljena satnica je visoka (19,99 €/h bruto po građevinskom kolektivnom ugovoru), ali firma postoji od maja 2024. i vrlo je mala, pa proveriti telefonom pre nego što se računa na to. Sanacije stanova po Grazu i Štajerskoj. Prednost: direktan kontakt sa vlasnikom, prijava ne zapinje u HR-u.",
+      "Oglasi samo na AMS-u (sajt firme nema Karriere stranicu). Novi oglas za Allrounder-a u sanaciji ne traži završen zanat, nego višegodišnje iskustvo u gradnji ili sanaciji — Belfor iskustvo se tu računa — i plaća 3.271,35 € bruto mesečno, više od većine firmi na listi. Traže vozačku B. Firma postoji od maja 2024. i vrlo je mala. Prijava mejlom na office@pleinimmo.at ili telefonom na +43 664 182 00 85 (raniji broj u listi bio je pogrešan). Prednost: direktan kontakt sa vlasnikom, prijava ne zapinje u HR-u.",
     vecKontaktirano: false,
   },
 
@@ -165,7 +164,7 @@ const POSLOVI = [
     preporuka: 2,
     kununu: "https://www.kununu.com/at/search?q=Lieb+Bau+Weiz",
     provereno:
-      "13.11.2026 sa willhaben-a i lieb.at: NESTALO — oba oglasa za sanaciju i popravke (LB 26 006 i LB 26 005) skinuta pre roka: willhaben „Diese Anzeige ist nicht mehr verfügbar“, a na lieb.at ih više nema. Iste satnice (19,99 €/h i 21,96 €/h) sada stoje samo uz oglase za Maurer/Betonbauer Hochbau Steiermark (LB 26 012 / LB 26 011), koji traže završen zanat zidara. Charlotte Leitgeber (+43 3172 2417-165, charlotte.leitgeber@lieb.at) — bez promena.",
+      "07.12.2026: bez promena — i dalje samo zidari (LB 26 012, LB 26 011), oglasa za sanaciju nema; Leitgeber ista. — 13.11.2026 sa willhaben-a i lieb.at: NESTALO — oba oglasa za sanaciju i popravke (LB 26 006 i LB 26 005) skinuta pre roka: willhaben „Diese Anzeige ist nicht mehr verfügbar“, a na lieb.at ih više nema. Iste satnice (19,99 €/h i 21,96 €/h) sada stoje samo uz oglase za Maurer/Betonbauer Hochbau Steiermark (LB 26 012 / LB 26 011), koji traže završen zanat zidara. Charlotte Leitgeber (+43 3172 2417-165, charlotte.leitgeber@lieb.at) — bez promena.",
     napomena:
       "Oglasi za sanaciju i popravke u Grazu (19,99 / 21,96 €/h) skinuti su pre roka. Iste satnice sada stoje samo za zidare u visokogradnji (Maurer/Betonbauer, Hochbau Steiermark — LB 26 012 Facharbeiter, LB 26 011 Vorarbeiter), a ti oglasi traže završen zanat zidara; mesto rada je Štajerska, ne izričito Graz. Velika firma, oko 1.200 zaposlenih. Ima smisla samo ako ima zidarsko iskustvo — onda pozvati Charlotte Leitgeber i pitati i za sanaciju. U prijavi OBAVEZNO navesti šifru oglasa.",
     vecKontaktirano: false,
@@ -184,7 +183,7 @@ const POSLOVI = [
     kununu: "https://www.kununu.com/at/search?q=Trummer+Sanierung",
     kontaktAlt: "Prijave: bewerbung@trummer.org",
     provereno:
-      "13.11.2026 sa trummer-sanierung.at (karriere, impresum): NOVO — dva objavljena oglasa: Aussendienst/Projektleiter (puno radno vreme, Kalsdorf/Graz, traži tehničku školu ili dugogodišnje iskustvo u građevini i dobar nemački) i čistačica (15 h nedeljno). Poziv „Wir suchen laufend Verstärkung … auch ohne ausgeschriebene Stelle“ i Montage („Trocknung aufstellen, Schäden sanieren“) i dalje stoje. NOVO: prijave na bewerbung@trummer.org. Alexandra i Rene Trummer, zentrale@trummer.org, 03135 20612, Hauptstraße 305 — bez promena.",
+      "07.12.2026: NOVO — AMS oglas „Allrounder:in Sanierung“ (objavljen 01.12.2026, Auftragsnr. 17436628, min. 16,81 €/h bruto + Überzahlung, 40 h, Hauptstraße 305): podovi, zidovi i plafoni, brušenje i lakiranje podova, molerski i stolarski radovi, „Allround-Tätigkeiten bei Sanierungen“ — sušenje se ne pominje; traži završen zanat, iskustvo, dobar nemački i vozačku B. Prijava ide preko AMS-a: CV i propratno pismo gospodinu Gruberu, f.gruber@ams.at, sa brojem 17436628 („Das bloße Zuschicken eines Lebenslaufs gilt NICHT als Bewerbung“). NOVO na sajtu: „Allround-Mitarbeiter (m/w/d) mit Schwerpunkt Fliesenlegen, ab sofort“, kontakt zentrale@trummer.org. — 13.11.2026 sa trummer-sanierung.at (karriere, impresum): NOVO — dva objavljena oglasa: Aussendienst/Projektleiter (puno radno vreme, Kalsdorf/Graz, traži tehničku školu ili dugogodišnje iskustvo u građevini i dobar nemački) i čistačica (15 h nedeljno). Poziv „Wir suchen laufend Verstärkung … auch ohne ausgeschriebene Stelle“ i Montage („Trocknung aufstellen, Schäden sanieren“) i dalje stoje. NOVO: prijave na bewerbung@trummer.org. Alexandra i Rene Trummer, zentrale@trummer.org, 03135 20612, Hauptstraße 305 — bez promena.",
     napomena:
       "Regionalna firma, dug staž u sušenju i sanaciji buđi. Nema objavljenih oglasa, ALI na Karriere stranici izričito pišu: „Wir suchen laufend Verstärkung — im Innendienst wie auf der Baustelle. Schreiben Sie uns, auch ohne ausgeschriebene Stelle.“ (tražimo stalno, pišite nam i bez oglasa). Primaju prijave za Montage („Trocknung aufstellen, Schäden sanieren“), Innendienst, Lager i Außendienst — Montage je njegovo. Manji tim, lakše da ga prime na razgovor nego u velikoj grupi.",
     vecKontaktirano: true,
@@ -221,7 +220,7 @@ const POSLOVI = [
     preporuka: 3,
     kununu: "https://www.kununu.com/at/search?q=Brugger+Entfeuchtung",
     provereno:
-      "13.11.2026 sa brugger-entfeuchtung.at (impresum, kontakt): bez promena — Margit Brugger (Geschäftsführung), 0316 47 17 71, office@brugger-entfeuchtung.at, Liebenauer Hauptstraße 181, radno vreme pon–čet 8–17, pet 8–12. I dalje nema Jobs/Karriere stranice, a oglasa nema ni na willhaben-u.",
+      "07.12.2026: bez promena — oglasa nema ni na sajtu ni na portalima; kontakti isti. — 13.11.2026 sa brugger-entfeuchtung.at (impresum, kontakt): bez promena — Margit Brugger (Geschäftsführung), 0316 47 17 71, office@brugger-entfeuchtung.at, Liebenauer Hauptstraße 181, radno vreme pon–čet 8–17, pet 8–12. I dalje nema Jobs/Karriere stranice, a oglasa nema ni na willhaben-u.",
     napomena:
       "Nema oglasa — inicijativna prijava. Uska specijalnost (odvlaživanje + kanalizaciona tehnika) koja se direktno poklapa s Belfor iskustvom. Preko 25 zaposlenih. Najbolje pozvati u radno vreme (pon–čet 8–17, pet 8–12) pa poslati CV na mejl.",
     vecKontaktirano: false,
@@ -259,7 +258,7 @@ const POSLOVI = [
     preporuka: 4,
     kununu: "https://www.kununu.com/at/search?q=HSP+Haustechnik",
     provereno:
-      "13.11.2026 sa hsp-haustechnik.at (oglasi, impresum): bez promena — „Geschäftsführung: Herr Dragan Pejic“, +43 664 4311536, office@hsp-haustechnik.at, Torpeterweg 22a. I dalje ista 4 oglasa (Gas-/Wasser-/Zentralheizungsmonteur u Grazu, Quereinsteiger/Montagehelfer, Monteure HKLS, Lehrlinge HKLS).",
+      "07.12.2026: bez promena — ista četiri oglasa; Pejic, telefon i adresa isti. — 13.11.2026 sa hsp-haustechnik.at (oglasi, impresum): bez promena — „Geschäftsführung: Herr Dragan Pejic“, +43 664 4311536, office@hsp-haustechnik.at, Torpeterweg 22a. I dalje ista 4 oglasa (Gas-/Wasser-/Zentralheizungsmonteur u Grazu, Quereinsteiger/Montagehelfer, Monteure HKLS, Lehrlinge HKLS).",
     napomena:
       "Porodični zanatski pogon, 18 godina iskustva, hitna služba 24/7. DIREKTOR DRAGAN PEJIC — po imenu verovatno naš čovek, pa razgovor može na našem jeziku. Oglasi su HKLS (grejanje/vodovod/klima), ne sanacija šteta, ali „Quereinsteiger/Montagehelfer“ izričito prima ljude iz drugih branši („Egal, was du vorher gemacht hast“) — plata po KV-u uz Überzahlung. Zvati na +43 664 4311536 i tražiti Pejića.",
     vecKontaktirano: false,
@@ -277,7 +276,7 @@ const POSLOVI = [
     preporuka: 3,
     kununu: "https://www.kununu.com/at/search?q=ETB+Bauer",
     provereno:
-      "13.11.2026 sa etb-bauer.at/kontakt i impresuma — bez promena: office@etb-bauer.at, Bernhard Bauer +43 664 4607371, Harald Bauer +43 664 2823190, Mooskirchnerstraße 21, 8561 Söding-Sankt Johann, radno vreme pon–čet 07:00–16:00, pet 07:00–13:00; obojica u Geschäftsführung. I dalje nema stranice sa oglasima.",
+      "07.12.2026: bez promena — oglasa nema; kontakti isti. — 13.11.2026 sa etb-bauer.at/kontakt i impresuma — bez promena: office@etb-bauer.at, Bernhard Bauer +43 664 4607371, Harald Bauer +43 664 2823190, Mooskirchnerstraße 21, 8561 Söding-Sankt Johann, radno vreme pon–čet 07:00–16:00, pet 07:00–13:00; obojica u Geschäftsführung. I dalje nema stranice sa oglasima.",
     napomena:
       "Nema objavljenih oglasa — ali imamo direktne mobilne brojeve oba vlasnika, što je najbrži put. Mala firma, sve ide preko telefona. Zvati pon–čet 07–16, pet 07–13.",
     vecKontaktirano: false,
@@ -296,7 +295,7 @@ const POSLOVI = [
     preporuka: 3,
     kununu: "https://www.kununu.com/at/search?q=Lederer-Grabner",
     provereno:
-      "13.11.2026 sa ledererbau.com (karijera, kontakt): bez promena — office@ledererbau.com, +43 316 47 25 81, Puchstraße 162, radno vreme pon–čet 07:00–16:30, pet 07:00–12:00; Martin Felber i Franz Karl Niederl (Gruppenleiter mit Prokura) sa istim brojevima. Na Karriere stranici i dalje samo opšti formular („Wir suchen die Besten“), bez pojedinačnih oglasa.",
+      "07.12.2026: bez promena — i dalje samo opšti formular, bez oglasa; Felber i Niederl isti. — 13.11.2026 sa ledererbau.com (karijera, kontakt): bez promena — office@ledererbau.com, +43 316 47 25 81, Puchstraße 162, radno vreme pon–čet 07:00–16:30, pet 07:00–12:00; Martin Felber i Franz Karl Niederl (Gruppenleiter mit Prokura) sa istim brojevima. Na Karriere stranici i dalje samo opšti formular („Wir suchen die Besten“), bez pojedinačnih oglasa.",
     napomena:
       "Građevinska firma koja radi i sanaciju šteta od buđi, požara i vode (Schimmel-, Brand- i Wasserschadensanierung). Nema objavljenih oglasa, ide se preko formulara na Karriere stranici ili direktno na office@ledererbau.com — ili pozvati jednog od dvojice šefova grupa (gore) i pitati ko vodi sanaciju šteta. Stabilan poslodavac u Grazu. Među šefovima gradilišta nema imena sa naših prostora.",
     vecKontaktirano: false,
@@ -317,7 +316,7 @@ const POSLOVI = [
     preporuka: 4,
     kununu: "https://www.kununu.com/at/search?q=ETS+Egger",
     provereno:
-      "13.11.2026 sa willhaben-a i ets-gruppe.com: oglas osvežen 09.11.2026 i aktivan, tekst isti — „Unser Team in Graz braucht Verstärkung“, „Bruttomindestlohn € 3.065,- + Zulagen“, prijava kod „Herrn Aron Rada, Gmeinstraße 19, 8055 Graz, aron.rada@ets.at, Tel.: 0664/60435250“. Na sajtu firme za Graz i dalje samo Bodenleger i Tischler; Entfeuchtungstechniker (Zeltweg, Kirchbichl, Karres) i Leckortungstechniker (Irdning, Marchtrenk/Wels, Karres) i dalje samo u drugim filijalama.",
+      "07.12.2026: oglas za Bodenleger na willhaben-u ponovo objavljen 07.12.2026, važi do 07.02.2027, i dalje 3.065 € i Aron Rada. Entfeuchtungstechniker se sada traži samo za Kirchbichl, Karres i Bruck an der Mur (Zeltweg više ne). — 13.11.2026 sa willhaben-a i ets-gruppe.com: oglas osvežen 09.11.2026 i aktivan, tekst isti — „Unser Team in Graz braucht Verstärkung“, „Bruttomindestlohn € 3.065,- + Zulagen“, prijava kod „Herrn Aron Rada, Gmeinstraße 19, 8055 Graz, aron.rada@ets.at, Tel.: 0664/60435250“. Na sajtu firme za Graz i dalje samo Bodenleger i Tischler; Entfeuchtungstechniker (Zeltweg, Kirchbichl, Karres) i Leckortungstechniker (Irdning, Marchtrenk/Wels, Karres) i dalje samo u drugim filijalama.",
     napomena:
       "NOVA FIRMA, profil 1:1 kao Belfor: sušenje i sanacija posle vode, požara i buđi, traženje curenja (Lecksuche, Leitungsortung) — oko 350 zaposlenih na 15 lokacija. Oglas je za podopolagača, ali među zadacima je i pomoć pri sanaciji šteta od požara, vode i buđi i pri sušenju, a u platnoj tabeli su i pomoćnik i Hilfsarbeiter (od 2.427 €). Pozvati Arona Radu i pitati da li u Grazu traže nekoga za sušenje/sanaciju — za to već imaju oglase u drugim filijalama.",
     vecKontaktirano: false,
@@ -354,7 +353,7 @@ const POSLOVI = [
     preporuka: 3,
     kununu: "https://www.kununu.com/at/search?q=Adecco",
     provereno:
-      "13.11.2026 sa willhaben-a: sva četiri oglasa i dalje aktivna, ponovo objavljena 06.–09.11.2026, „Einsatzort Graz“, isti kontakt „Ivan Blazevic, T +435991180013, M ivan.blazevic@contact.adecco.at“ (kod Installateur-a i dalje +435991180000). Satnice iste: Bodenleger i Trockenbau od 15,45 €/h, Fliesenleger od 15,30 €/h, Installateur od 15,40 €/h. I dalje važi: prijave poslate mejlom se ne razmatraju.",
+      "07.12.2026: sva četiri oglasa i dalje aktivna (osveženi 04.–07.12.2026), iste satnice, isti Ivan Blazevic. Novo, ali manje važno: Maler:in u Unterpremstätten-u, 15,62 €/h, kontakt kancelarija Adecco Graz (graz.310@adecco.at, +43 59911 80000). — 13.11.2026 sa willhaben-a: sva četiri oglasa i dalje aktivna, ponovo objavljena 06.–09.11.2026, „Einsatzort Graz“, isti kontakt „Ivan Blazevic, T +435991180013, M ivan.blazevic@contact.adecco.at“ (kod Installateur-a i dalje +435991180000). Satnice iste: Bodenleger i Trockenbau od 15,45 €/h, Fliesenleger od 15,30 €/h, Installateur od 15,40 €/h. I dalje važi: prijave poslate mejlom se ne razmatraju.",
     napomena:
       "Agencija (Leiharbeit), ne direktan poslodavac — plata je niža nego kod firmi gore. Ali Ivan Blazevic je po imenu verovatno naš i radi baš zanatske poslove u Grazu: pozvati ga, reći da ima Belfor iskustvo (sušenje, voda, požar) i pitati da li ima klijenta za sanaciju šteta. VAŽNO: Adecco ne uzima u obzir prijave poslate mejlom — prvo telefon, pa prijava preko dugmeta „Direkt bewerben“ u oglasu.",
     vecKontaktirano: false,
@@ -362,16 +361,16 @@ const POSLOVI = [
   {
     id: "synergie-graz",
     firma: "Synergie Personal (agencija) — za neimenovanu firmu za sanaciju šteta u Grazu",
-    pozicija: "Allround-Handwerker · Tischler/Bodenleger — podovi, pločice, kod firme za sanaciju šteta u Grazu (min. 3.157,87 € bruto)",
+    pozicija: "Allround-Handwerker · Bodenlegerhelfer (ranije „Tischler/Bodenleger“) — podovi, pločice, kod firme za sanaciju šteta u Grazu (min. 3.157,87 € bruto)",
     link: "https://www.synergiejobs.at/aktuelle-stellen/fliesenleger-m-w-d-63796/",
     kontakt: "Kancelarija Graz (ime nije objavljeno)",
     email: "office.graz@synergiejobs.at",
-    adresa: "Otto-Baumgartner-Straße 4/Top 3a, 8055 Seiersberg",
+    adresa: "Kancelarija Graz: Keplerstraße 108, 8020 Graz (po podacima sa sajta agencije; ranije navedena adresa u Seiersbergu se nigde više ne pojavljuje) · mesto rada: 8053 Graz",
     udaljenost: "Graz",
     preporuka: 2,
     kununu: "https://www.kununu.com/at/search?q=Synergie+Personal",
     provereno:
-      "13.11.2026 sa willhaben-a i synergiejobs.at: oglas na willhaben-u je ISTEKAO, ali isti oglas „Allround-Handwerker (w/w/d) Boden, Fliesen & Mehr“ i dalje stoji na sajtu agencije (objavljen 18.08.2026), plata ista: „Das gesetzliche Mindestentgelt beträgt € 3.157,87 brutto / Monat“. NOVO: za istog klijenta („International führendes Unternehmen in der Schadensanierung … Graz“) agencija od 09.11.2026 traži i Tischler / Bodenleger (3.157,87 €), a stoji i BodenlegerIn (3.062,86 €, od 26.02.2026). Ime klijenta i dalje nije navedeno — po tekstu oglasa vrlo verovatno BELFOR, nije potvrđeno. Adresa kancelarije Graz nije ponovo proverena.",
+      "07.12.2026 sa synergiejobs.at: sva tri oglasa za istog klijenta i dalje stoje, plate iste. PROMENJENO: oglas Tischler/Bodenleger sada se zove „Bodenlegerhelfer (m/w/d)“ — tekst i 3.157,87 € isti. U podacima svih oglasa mesto rada je poštanski broj 8053 Graz — isti broj kao BELFOR Graz (Unterer Bründlweg 34, 8053), što ide u prilog pretpostavci da je klijent BELFOR, ali to i dalje nije potvrđeno. Adresa kancelarije: na stranicama agencije stoji Keplerstraße 108, 8020 Graz, a ne Seiersberg. — 13.11.2026 sa willhaben-a i synergiejobs.at: oglas na willhaben-u je ISTEKAO, ali isti oglas „Allround-Handwerker (w/w/d) Boden, Fliesen & Mehr“ i dalje stoji na sajtu agencije (objavljen 18.08.2026), plata ista: „Das gesetzliche Mindestentgelt beträgt € 3.157,87 brutto / Monat“. NOVO: za istog klijenta („International führendes Unternehmen in der Schadensanierung … Graz“) agencija od 09.11.2026 traži i Tischler / Bodenleger (3.157,87 €), a stoji i BodenlegerIn (3.062,86 €, od 26.02.2026). Ime klijenta i dalje nije navedeno — po tekstu oglasa vrlo verovatno BELFOR, nije potvrđeno. Adresa kancelarije Graz nije ponovo proverena.",
     napomena:
       "Posao je 1:1 (sanacija posle požara, vode i oluje), plata dobra — ALI agencija ne kaže ko je klijent. VRLO VEROVATNO JE BELFOR (njegov bivši poslodavac): zadaci u Synergie oglasu za Tischler/Bodenleger skoro doslovno odgovaraju BELFOR-ovom oglasu za Bodenleger („Möbel De- und Remontagen … Selbstständige Durchführung der Arbeiten“), BELFOR sebe naziva „weltweite Nr. 1 bei der Schadensanierung“, ima filijalu u Grazu i baš sada (07.11.2026) traži Allroundmonteur-a za Graz. Polygon-ova „Graz“ filijala je zapravo u Frohnleiten-u. PRE PRIJAVE obavezno pitati Synergie ko je klijent — ako je BELFOR, ne prijavljivati se. Oglas nudi i „Option zur Übernahme“. Za istog klijenta agencija traži i Tischler/Bodenleger (od 09.11.2026) i BodenlegerIn (3.062,86 €).",
     vecKontaktirano: false,
@@ -379,10 +378,10 @@ const POSLOVI = [
   {
     id: "entfeuchter-lieboch",
     firma: "der entfeuchter Wasserschadensanierungs GmbH",
-    pozicija: "Entfeuchtungstechniker (obuka u firmi) · Sanierungsfachkraft — Lieboch",
-    link: "https://www.entfeuchter.com/job/entfeuchtungstechniker/",
+    pozicija: "Entfeuchtungstechniker (obuka u firmi, od 2.180 € + Überzahlung) · Allroundkraft Sanierungsteam — pločice (2.650 €) ili podovi (2.450 €) — Lieboch",
+    link: "https://jobs.ams.at/public/emps/jobs/bf74fffa-cc33-33f7-8803-a969fbf8b84d",
     kontakt: "Kancelarija; direktori Ing. Paul Pagitsch i Ing. Michael Pagitsch",
-    kontaktAlt: "Prijem šteta i koordinacija: Edeltraud Doppler Haj-Youssef · doppler@entfeuchter.com — projektni vođa (buđ): Thomas Pagitsch · t.pagitsch@entfeuchter.com",
+    kontaktAlt: "Prijave po AMS oglasima: Christine Stroß, asistentkinja direktora · stross@entfeuchter.com — prijem šteta i koordinacija: Edeltraud Doppler Haj-Youssef · doppler@entfeuchter.com — projektni vođa (buđ): Thomas Pagitsch · t.pagitsch@entfeuchter.com",
     email: "office@entfeuchter.com",
     telefon: "0316 29 41 47",
     adresa: "Industriestraße Süd 18, 8501 Lieboch",
@@ -390,9 +389,9 @@ const POSLOVI = [
     preporuka: 5,
     kununu: "https://www.kununu.com/at/search?q=der+entfeuchter",
     provereno:
-      "13.11.2026 sa entfeuchter.com (oglasi, tim, impresum) i evi.gv.at: i dalje otvoreno „Entfeuchtungstechniker (M/W/D) auf Vollzeitbasis“ (iskustvo „im Baunebengewerbe“, vozačka B, „Hauseigene Ausbildung zum Entfeuchtungstechniker“, službeno vozilo, „Bereitschaft zu Überzahlung“ bez cifre) i „Sanierungsfachkraft“ (podopolagač ili keramičar). Po podacima sajta oba oglasa stoje od 2023. (11.10.2023 i 18.07.2023) — stalni oglasi, ne nova mesta. Na stranici tima i dalje 16 ljudi; direktori Paul i Michael Pagitsch po registru. Sertifikat sajta je istekao 05.11.2026 — pretraživač pokazuje upozorenje; stranica se otvori kad se ono prihvati.",
+      "07.12.2026 sa AMS-a (oglasi otvoreni u pretraživaču) i entfeuchter.com: NOVO — četiri AMS oglasa, svi sa prijavom „per E-Mail an stross@entfeuchter.com“: Entfeuchtungstechniker/in (28.10.2026, Auftragsnr. 17404248, min. 2.180 € bruto, „Bereitschaft zur Überzahlung“, dovoljna i samo osnovna škola), „Allroundkraft für unser Sanierungsteam“ sa težištem na pločicama (2.650 €, 15.10. i 28.10.2026) i sa težištem na podovima (2.450 €, 09.10.2026, „Kenntnisse im Bodenlegen unbedingt erforderlich“). Oglas na sajtu firme i dalje stoji. Sertifikat sajta je obnovljen (važi do 21.04.2027) — upozorenja u pretraživaču više nema. Tim: 16 ljudi, Doppler Haj-Youssef i Thomas Pagitsch i dalje tu; Christine Stroß je „Assistenz der Geschäftsführung“. — 13.11.2026 sa entfeuchter.com (oglasi, tim, impresum) i evi.gv.at: i dalje otvoreno „Entfeuchtungstechniker (M/W/D) auf Vollzeitbasis“ (iskustvo „im Baunebengewerbe“, vozačka B, „Hauseigene Ausbildung zum Entfeuchtungstechniker“, službeno vozilo, „Bereitschaft zu Überzahlung“ bez cifre) i „Sanierungsfachkraft“ (podopolagač ili keramičar). Po podacima sajta oba oglasa stoje od 2023. (11.10.2023 i 18.07.2023) — stalni oglasi, ne nova mesta. Na stranici tima i dalje 16 ljudi; direktori Paul i Michael Pagitsch po registru. Sertifikat sajta je istekao 05.11.2026.",
     napomena:
-      "NOVA FIRMA, profil 1:1: traženje curenja, odvlaživanje/sušenje, sanacija posle vode, buđ — hitna služba 0–24. Postoji od 1990, na stranici tima 16 ljudi (od toga 4 tehničara za curenje). Oglas za Entfeuchtungstechniker-a je tačno njegov posao, a obuku daju sami. Radno vreme pon–čet 07:30–16:30, pet 07:30–12:00. U Lieboch-u je i Profi MAX — dve firme za sušenje na par minuta jedna od druge. Nema imena sa naših prostora.",
+      "NOVA FIRMA, profil 1:1: traženje curenja, odvlaživanje/sušenje, sanacija posle vode, buđ — hitna služba 0–24. Postoji od 1990, na stranici tima 16 ljudi (od toga 4 tehničara za curenje). Oglas za Entfeuchtungstechniker-a je tačno njegov posao, a obuku daju sami; na AMS-u je to sada svež oglas (28.10.2026) sa minimumom od 2.180 € i spremnošću na Überzahlung — sa Belfor iskustvom tražiti više. Prijava mejlom na stross@entfeuchter.com, kako piše u AMS oglasima. Radno vreme pon–čet 07:30–16:30, pet 07:30–12:00. U Lieboch-u je i Profi MAX — dve firme za sušenje na par minuta jedna od druge. Nema imena sa naših prostora.",
     vecKontaktirano: false,
   },
   {
@@ -409,7 +408,7 @@ const POSLOVI = [
     preporuka: 4,
     kununu: "https://www.kununu.com/at/search?q=Trockenmax",
     provereno:
-      "13.11.2026: sajt trockenmax.at i dalje pokazuje samo zaštitu od botova (403). Po javnom registru (evi.gv.at) direktor je Christian Thomann (od 2011), bez insolventnosti. Herold (podaci od 24.10.2026) potvrđuje office@trockenmax.at, +43 316 418989 i adresu; tamo piše 11–20 zaposlenih (arhivirani sajt je navodio 32). Ime Daum i mobilni brojevi su i dalje samo sa arhiviranog sajta. Oglasa nema ni na portalima.",
+      "07.12.2026: sajt i dalje blokira automatsko čitanje; Herold (podaci od 25.11.2026) potvrđuje telefon, office@ i adresu — bez promena. — 13.11.2026: sajt trockenmax.at i dalje pokazuje samo zaštitu od botova (403). Po javnom registru (evi.gv.at) direktor je Christian Thomann (od 2011), bez insolventnosti. Herold (podaci od 24.10.2026) potvrđuje office@trockenmax.at, +43 316 418989 i adresu; tamo piše 11–20 zaposlenih (arhivirani sajt je navodio 32). Ime Daum i mobilni brojevi su i dalje samo sa arhiviranog sajta. Oglasa nema ni na portalima.",
     napomena:
       "NOVA FIRMA, profil 1:1 osim požara: hitna služba posle vode, tehničko sušenje, traženje curenja bez razbijanja, buđ, pa kompletna unutrašnja sanacija (imaju svoje zidare, keramičare, stolare, molere i podopolagače). Oko 30 zaposlenih, 10 km od Graza. Oglasa nema — pozvati kancelariju (pon–čet 07:30–16:30, pet do 12:00), pitati za direktora Thomanna da li im treba tehničar za sušenje, pa poslati CV. Nema imena sa naših prostora.",
     vecKontaktirano: false,
@@ -428,7 +427,7 @@ const POSLOVI = [
     preporuka: 3,
     kununu: "https://www.kununu.com/at/search?q=eisb%C3%A4r",
     provereno:
-      "13.11.2026 sa eisbaer.com (kontakt, tim, oglasi): bez promena — odeljenje za štete od vode u Grazu, office@eisbaer-graz.com, +43 316 24 35 35; Yvonne Lindner (projektni vođa) i Christoph Szapacs (tehnički šef) i dalje na stranici tima. Na stranici sa oglasima 5 mesta i inicijativna prijava, nijedno u Grazu (Wels, Innsbruck, Wien).",
+      "07.12.2026: bez promena — 5 oglasa, nijedan u Grazu; tim u Grazu isti (nova je samo Nadine Gradischnig u prodaji, strana klima uređaja). — 13.11.2026 sa eisbaer.com (kontakt, tim, oglasi): bez promena — odeljenje za štete od vode u Grazu, office@eisbaer-graz.com, +43 316 24 35 35; Yvonne Lindner (projektni vođa) i Christoph Szapacs (tehnički šef) i dalje na stranici tima. Na stranici sa oglasima 5 mesta i inicijativna prijava, nijedno u Grazu (Wels, Innsbruck, Wien).",
     napomena:
       "Grupa za klimatizaciju i odvlaživanje sa filijalama u Beču, Welsu, Innsbrucku i Grazu; u Grazu je odeljenje baš za štete od vode. Oglasa za Graz sada nema — pozvati, pitati Yvonne Lindner da li traže tehničara za sušenje, pa poslati inicijativnu prijavu. U filijali Graz nema imena sa naših prostora (ima ih u Beču i Welsu).",
     vecKontaktirano: false,
@@ -447,7 +446,7 @@ const POSLOVI = [
     preporuka: 3,
     kununu: "https://www.kununu.com/at/search?q=Goldgruber",
     provereno:
-      "13.11.2026 sa goldgruber.eu: bez promena — na stranici sa poslovima i dalje nema konkretnih oglasa, samo „Wir suchen gute Mitarbeiter … schicken Sie uns einfach Ihre Initiativbewerbung“. Kontakt isti: +43 3112 36 220-0, +43 664 42 100 08, office@goldgruber.eu. Na portalima nema oglasa.",
+      "07.12.2026: bez promena — i dalje samo poziv na inicijativnu prijavu. — 13.11.2026 sa goldgruber.eu: bez promena — na stranici sa poslovima i dalje nema konkretnih oglasa, samo „Wir suchen gute Mitarbeiter … schicken Sie uns einfach Ihre Initiativbewerbung“. Kontakt isti: +43 3112 36 220-0, +43 664 42 100 08, office@goldgruber.eu. Na portalima nema oglasa.",
     napomena:
       "NOVA FIRMA: sušenje posle štete od vode (i estriha i izolacije), traženje curenja, buđ, neprijatni mirisi, iznajmljivanje sušača — bez požara. Srednja firma sa svojim tehničarima, Gleisdorf ~25 km istočno. Oglasa nema, ali izričito pozivaju na inicijativnu prijavu. Nema imena sa naših prostora.",
     vecKontaktirano: false,
@@ -467,7 +466,7 @@ const POSLOVI = [
     preporuka: 3,
     kununu: "https://www.kununu.com/at/search?q=S%C3%BCdmann",
     provereno:
-      "13.11.2026 sa suedmann.at i evi.gv.at: sajt nepromenjen (sušenje i sanacija posle vode, suvi zid; +43 676 5300275, office@suedmann.at; na sajtu i dalje Ebnerweg 29, Tillmitsch). Po registru firma je 15.10.2026 preselila sedište na Schubert-Straße 7, 8430 Leibnitz. Direktori Matej Capin i Hans Jürgen Resch i prokuristkinja Ines Kesinovic bez promene, nema insolventnosti. Adresa bez „www“ (suedmann.at) vodi na stranicu koja se ne otvara — koristiti www.suedmann.at. Oglasa nema.",
+      "07.12.2026: bez promena — sajt i dalje navodi Tillmitsch, u registru ništa novije od preseljenja 15.10. — 13.11.2026 sa suedmann.at i evi.gv.at: sajt nepromenjen (sušenje i sanacija posle vode, suvi zid; +43 676 5300275, office@suedmann.at; na sajtu i dalje Ebnerweg 29, Tillmitsch). Po registru firma je 15.10.2026 preselila sedište na Schubert-Straße 7, 8430 Leibnitz. Direktori Matej Capin i Hans Jürgen Resch i prokuristkinja Ines Kesinovic bez promene, nema insolventnosti. Adresa bez „www“ (suedmann.at) vodi na stranicu koja se ne otvara — koristiti www.suedmann.at. Oglasa nema.",
     napomena:
       "Mala firma južno od Graza (Tillmitsch/Leibnitz, ~33 km — malo preko granice od 30 km). Radi odvlaživanje i sanaciju posle vode. Direktor Matej Capin i prokuristkinja Ines Kesinovic — po imenima verovatno govore naš jezik. Oglasa nema: pozvati, predstaviti se na našem i pitati da li im treba neko sa Belfor iskustvom.",
     vecKontaktirano: false,
@@ -486,7 +485,7 @@ const POSLOVI = [
     preporuka: 3,
     kununu: "https://www.kununu.com/at/search?q=Trosecc",
     provereno:
-      "13.11.2026 sa trosecc.at (tim, kontakt): bez promena — vlasnik Dipl.-Ing. Helfried Rittner; „Dzevad Osmancevic — Teamleiter Servicetechnik“. Kontakt 0316 24 11 12, rittner@trosecc.at, pon–pet 08–17. Oglasa i Karriere stranice nema.",
+      "07.12.2026: bez promena — Rittner i Osmancevic na stranici tima, kontakti isti. — 13.11.2026 sa trosecc.at (tim, kontakt): bez promena — vlasnik Dipl.-Ing. Helfried Rittner; „Dzevad Osmancevic — Teamleiter Servicetechnik“. Kontakt 0316 24 11 12, rittner@trosecc.at, pon–pet 08–17. Oglasa i Karriere stranice nema.",
     napomena:
       "Mala firma blizu Graza: isušivanje zidova, horizontalne barijere protiv vlage, uklanjanje buđi, analiza objekta. Poklapanje delimično (nema sušenja posle akutnih šteta od vode), ali vlaga i buđ su njegov posao. Šef servisnog tima Dzevad Osmancevic — po imenu verovatno naš: pozvati kancelariju i tražiti njega.",
     vecKontaktirano: false,
@@ -506,7 +505,7 @@ const POSLOVI = [
     preporuka: 2,
     kununu: "https://www.kununu.com/at/search?q=Krajina+Bau",
     provereno:
-      "13.11.2026 sa krajina.at: bez promena — „Stjepan Krajina — Geschäftsführer“, ks@krajina-bau.at, 0699 102 886 84; „Ana Krajina — Administration“; office@krajina-bau.at, +43 676 37 72 090; „40+ Mitarbeiter“, „Seit 2015“. Oglasa i Karriere stranice nema.",
+      "07.12.2026: bez promena (u timu je nova Sandra Brandtner, knjigovodstvo). — 13.11.2026 sa krajina.at: bez promena — „Stjepan Krajina — Geschäftsführer“, ks@krajina-bau.at, 0699 102 886 84; „Ana Krajina — Administration“; office@krajina-bau.at, +43 676 37 72 090; „40+ Mitarbeiter“, „Seit 2015“. Oglasa i Karriere stranice nema.",
     napomena:
       "NIJE firma za sanaciju šteta — gradi kuće po fiksnoj ceni. Na listi je zbog jezika: vlasnik Stjepan Krajina i Ana Krajina su po imenima verovatno naši, firma ima 40+ zaposlenih i radi i u Hrvatskoj. Rezerva za posao na našem jeziku ako sanacija ne uspe — zvati direktno vlasnika.",
     vecKontaktirano: false,
@@ -525,7 +524,7 @@ const POSLOVI = [
     preporuka: 2,
     kununu: "https://www.kununu.com/at/search?q=Holzer+Installationen",
     provereno:
-      "13.11.2026 sa holzer-installationen.at: bez promena — otvoreno „Helfer — ab € 2.000, 38,5 h“, bez potrebne škole, i Installateur od 2.900 € (traži završen zanat). Na stranici tima i dalje Salem Salihovic (Techniker), Zlatan Gutic (Helfer), Kristijan Svajger (Installateur); ukupno 13 ljudi.",
+      "07.12.2026: oglas za Helfer (od 2.000 €) i dalje otvoren, tim isti. Novo na AMS-u od 17.11.: GWH-Installateur_in (od 3.400 €), ali traži završen zanat instalatera — nije za njega. — 13.11.2026 sa holzer-installationen.at: bez promena — otvoreno „Helfer — ab € 2.000, 38,5 h“, bez potrebne škole, i Installateur od 2.900 € (traži završen zanat). Na stranici tima i dalje Salem Salihovic (Techniker), Zlatan Gutic (Helfer), Kristijan Svajger (Installateur); ukupno 13 ljudi.",
     napomena:
       "Vodoinstalacije i grejanje, ne sanacija — ali kod pucanja cevi rade traženje curenja, otvaranje i popravku, pa iskustvo sa vodom pomaže. Na listi zbog jezika: u timu su trojica sa imenima sa naših prostora. Plata za pomoćnika je niska (od 2.000 €) — samo kao rezerva.",
     vecKontaktirano: false,
@@ -569,7 +568,8 @@ const POSLOVI = [
       "13.11.2026 sa kompetenz-entfeuchtung.at (karijera, „Unternehmen“, impresum) i evi.gv.at: na stranici Karriere piše „Wir sind immer auf der Suche nach zuverlässigen und engagierten Mitarbeitern (m/w/d), insbesondere Maler, Bodenleger und Trockenbauer … Ob mit Erfahrung in Sanierung, Trocknung oder Handwerk oder als motivierter Quereinsteiger“, a u formularu za prijavu postoji i „Sanierungsmitarbeiter/in“. Usluge: Leckortung, „Technische Trocknung“, buđ, sanacija, hitna služba 24/7. Firma je upisana u Firmenbuch 13.10.2026 (FN 688025b), jedini vlasnik i direktor je Wolfgang Baumann. Ranije je radila kao „Wolfgang Baumann e.U. Wasserschadensanierung“ (WKO). Radno vreme pon–čet 07:00–17:00.",
     napomena:
       "NOVA FIRMA, profil 1:1: tehničko sušenje, sanacija posle vode, buđ. Traženje curenja rade preko partnerskih firmi. Na karijernoj stranici izričito traže ljude za sanaciju, podove, suvi zid i molerske radove, a primaju i ljude iz drugih zanata — to je tačno njegovo Belfor iskustvo. Firma je mala i porodična (na stranici tima su samo Wolfgang i Anita Baumann), ali kaže da raste. Imena sa naših prostora nema. Najbolje pozvati Baumanna direktno pa poslati CV na office@. Prijava ide i preko formulara na sajtu.",
-    vecKontaktirano: true,
+    status: "odbijen",
+    razlog: "nemaju dovoljno posla",
   },
   {
     id: "ifm-graz",
@@ -604,7 +604,7 @@ const POSLOVI = [
     preporuka: 3,
     kununu: "https://www.kununu.com/at/search?q=Die+Leckorter",
     provereno:
-      "13.11.2026 sa leckorter.com (karijera, „Über uns“, impresum) i evi.gv.at: lokacija Graz je Alte Poststraße 269, 8053 Graz (Herold navodi staru adresu Brückenkopfgasse 1). Na karijernoj stranici piše „Du bist gelernter Installateur, willst mit anpacken …“ i „WIR SUCHEN AKTUELL 2 MESSTECHNIKER IM RAUM NIEDERÖSTERREICH“, a za Graz konkretnog oglasa nema. O svom poslu kažu: „Wir legen die Schadstelle frei, setzen Notabdichtungen …“. Firmenbuch FN 600456z: direktori Hans Peter Fötsch i Jasmin Schomburg, vlasnik je od 11.08.2026 FS Partners GmbH.",
+      "07.12.2026: bez promena — i dalje traže tehničare samo za Donju Austriju; adresa u Grazu ista. — 13.11.2026 sa leckorter.com (karijera, „Über uns“, impresum) i evi.gv.at: lokacija Graz je Alte Poststraße 269, 8053 Graz (Herold navodi staru adresu Brückenkopfgasse 1). Na karijernoj stranici piše „Du bist gelernter Installateur, willst mit anpacken …“ i „WIR SUCHEN AKTUELL 2 MESSTECHNIKER IM RAUM NIEDERÖSTERREICH“, a za Graz konkretnog oglasa nema. O svom poslu kažu: „Wir legen die Schadstelle frei, setzen Notabdichtungen …“. Firmenbuch FN 600456z: direktori Hans Peter Fötsch i Jasmin Schomburg, vlasnik je od 11.08.2026 FS Partners GmbH.",
     napomena:
       "NOVA FIRMA, specijalizovana samo za traženje curenja: termografija, tracer gas, akustika, endoskopija. Posle toga otvaraju mesto curenja i privremeno ga zatvaraju. Rade po celoj Austriji, a u Štajerskoj imaju lokacije u Eibiswald-u, Grazu i Leobenu. Nema sušenja ni sanacije, ali Leckortung iz Belfora mu je ovde direktna prednost. Uslov je zanat instalatera („gelernter Installateur“), pa prvo pozvati i pitati da li za Graz primaju i nekoga sa iskustvom u Leckortung-u bez instalaterskog ispita. U Leobenu radi partnerska firma „Alen Ilic Ortungstechnik“ — po imenu verovatno naš čovek, ali to je ~60 km od Graza.",
     vecKontaktirano: false,
@@ -623,7 +623,7 @@ const POSLOVI = [
     preporuka: 2,
     kununu: "https://www.kununu.com/at/search?q=lecksuche.at",
     provereno:
-      "13.11.2026 sa lecksuche.at (oglas, tim, impresum) i evi.gv.at: otvoren oglas „Leckortungstechniker (m/w/d) — Für den Raum Kärnten, Steiermark, Salzburg und Niederösterreich“. Traže „ausgebildeter Leckortungstechniker (von Vorteil) oder GWH Installateur mit LAP“, „ausgezeichnetes Deutsch in Wort und Schrift“ i vozačku B najmanje 3 godine. Nude službeno vozilo i „Kollektivvertragliche Entlohnung mit Bereitschaft zur deutlichen Überbezahlung“. Prijava: „martin.wagner@lecksuche.at … oder telefonisch unter 0664 - 1267502“. Na stranici tima je 5 tehničara za Štajersku. Firmenbuch FN 550780x: direktor Martin Wagner, prokuristkinja Melanie Wagner. PAŽNJA: po podacima stranice oglas je objavljen još 13.01.2026 — možda je već popunjen.",
+      "07.12.2026: bez promena — oglas i dalje stoji, 5 tehničara u Štajerskoj isti. — 13.11.2026 sa lecksuche.at (oglas, tim, impresum) i evi.gv.at: otvoren oglas „Leckortungstechniker (m/w/d) — Für den Raum Kärnten, Steiermark, Salzburg und Niederösterreich“. Traže „ausgebildeter Leckortungstechniker (von Vorteil) oder GWH Installateur mit LAP“, „ausgezeichnetes Deutsch in Wort und Schrift“ i vozačku B najmanje 3 godine. Nude službeno vozilo i „Kollektivvertragliche Entlohnung mit Bereitschaft zur deutlichen Überbezahlung“. Prijava: „martin.wagner@lecksuche.at … oder telefonisch unter 0664 - 1267502“. Na stranici tima je 5 tehničara za Štajersku. Firmenbuch FN 550780x: direktor Martin Wagner, prokuristkinja Melanie Wagner. PAŽNJA: po podacima stranice oglas je objavljen još 13.01.2026 — možda je već popunjen.",
     napomena:
       "NOVA FIRMA, takođe samo traženje curenja (voda, grejanje, kanalizacija, ravni krovovi). Radi za osiguranja, instalatere i firme za sanaciju. Oglas pokriva Štajersku, a Leckortung je njegov posao. PREPREKA: traže „odličan nemački“ i obuku za Leckortung ili instalaterski ispit. Zvati Wagnera direktno i pomenuti Belfor iskustvo sa traženjem curenja. Isti čovek je direktor i instalaterske firme Dampfhofer u Grazu, pa je moguće da se radi iz Graza. Nema imena sa naših prostora u Štajerskoj (u Beču ima).",
     vecKontaktirano: false,
@@ -642,7 +642,7 @@ const POSLOVI = [
     preporuka: 3,
     kununu: "https://www.kununu.com/at/search?q=H+%26+A+Sanierungsgesellschaft",
     provereno:
-      "13.11.2026 sa ha-sanierung.at (početna, sanacija posle vode, impresum, kontakt) i evi.gv.at: „Trockenlegung, Sanierung von Kanal- und Rohrleitungen sowie Wasserschäden, Leckortung aller Art, Schimmelbekämpfung“ u celoj Štajerskoj. Kod šteta od vode rade i podove, pločice, molerske radove i unutrašnje uređenje. Firma postoji od 2018. Firmenbuch FN 487559z: direktori Andreas Huber, Andreas Almer i (od 03.03.2026) Christian Fuchs. Radno vreme pon–čet 07:30–16:00, pet 07:30–13:00. Stranice sa oglasima nema.",
+      "07.12.2026: bez promena — kontakti isti. — 13.11.2026 sa ha-sanierung.at (početna, sanacija posle vode, impresum, kontakt) i evi.gv.at: „Trockenlegung, Sanierung von Kanal- und Rohrleitungen sowie Wasserschäden, Leckortung aller Art, Schimmelbekämpfung“ u celoj Štajerskoj. Kod šteta od vode rade i podove, pločice, molerske radove i unutrašnje uređenje. Firma postoji od 2018. Firmenbuch FN 487559z: direktori Andreas Huber, Andreas Almer i (od 03.03.2026) Christian Fuchs. Radno vreme pon–čet 07:30–16:00, pet 07:30–13:00. Stranice sa oglasima nema.",
     napomena:
       "NOVA FIRMA, profil skoro 1:1 (bez požara): sanacija posle vode sa traženjem curenja i završnim radovima (podovi, pločice, molerski radovi) i obračunom sa osiguranjem. Plus isušivanje zidova, buđ i sanacija cevi. Broj zaposlenih nije objavljen. Oglasa nema: pozvati u radno vreme i pitati da li im treba radnik za sušenje i sanaciju. Nema imena sa naših prostora. U Gleisdorf-u je i Goldgruber — dve firme blizu jedna druge.",
     vecKontaktirano: false,
@@ -653,16 +653,16 @@ const POSLOVI = [
     pozicija: "Sanacija posle vode, sušenje objekata — bez oglasa, inicijativna prijava",
     link: null,
     kontakt: "Manfred Thurner — vlasnik sa punom odgovornošću (Komplementär)",
-    email: "office@trockenprofi.at",
+    kontaktAlt: "office@trockenprofi.at više ne prima poštu — domen trockenprofi.at je ugašen",
     telefon: "+43 664 3950181",
     adresa: "Pirolgasse 14, 8076 Vasoldsberg",
     udaljenost: "~12 km",
-    preporuka: 3,
+    preporuka: 2,
     kununu: "https://www.kununu.com/at/search?q=Trockenprofi",
     provereno:
-      "13.11.2026 sa trockenprofi.at (početna, usluge, kontakt) i evi.gv.at: „Familienunternehmen mit Sitz in Vasoldsberg bei Graz. Unser Team besteht aus erfahrenen Experten, die jahrelang in der Trocknungsbranche tätig sind.“ Usluge: „Wasserschadensanierung, Gebäudetrocknung, Bauwerktrocknung, Spezialtrocknungen“. Kancelarija pon–pet 07:30–17:30. Firmenbuch FN 574004z, upisana 05.02.2022, delatnost „Entfeuchtung“. Komplementär je Manfred Thurner. Oglasa i Karriere stranice nema.",
+      "07.12.2026: SAJT I MEJL NE RADE — domen trockenprofi.at je „gesperrt“, po nic.at registru u statusu brisanja (pendingDelete) od 23.09.2026, i nema mejl server, pa office@trockenprofi.at ne prima poštu. Firma je i dalje upisana u registar (evi.gv.at: nema brisanja ni stečaja; nije ni na WKO spisku stečajeva). Jedini kontakt koji ostaje je mobilni +43 664 3950181. — 13.11.2026 sa trockenprofi.at (početna, usluge, kontakt) i evi.gv.at: „Familienunternehmen mit Sitz in Vasoldsberg bei Graz. Unser Team besteht aus erfahrenen Experten, die jahrelang in der Trocknungsbranche tätig sind.“ Usluge: „Wasserschadensanierung, Gebäudetrocknung, Bauwerktrocknung, Spezialtrocknungen“. Kancelarija pon–pet 07:30–17:30. Firmenbuch FN 574004z, upisana 05.02.2022, delatnost „Entfeuchtung“. Komplementär je Manfred Thurner. Oglasa i Karriere stranice nema.",
     napomena:
-      "NOVA FIRMA, uska specijalnost: sušenje posle vode, kao Belfor tehničko sušenje. Mala porodična firma (pet ortaka, osnovana 2022.), 12 km jugoistočno od Graza. Sajt je vrlo skroman i broj zaposlenih nije poznat. Oglasa nema: pozvati mobilni, pitati Thurnera da li im treba tehničar za sušenje, pa poslati CV. Nema imena sa naših prostora.",
+      "NOVA FIRMA, uska specijalnost: sušenje posle vode, kao Belfor tehničko sušenje. Mala porodična firma (pet ortaka, osnovana 2022.), 12 km jugoistočno od Graza. Sajt je vrlo skroman i broj zaposlenih nije poznat. Oglasa nema. PAŽNJA: od decembra im sajt i mejl ne rade (domen ugašen), pa je pitanje da li firma još radi — samo pozvati mobilni +43 664 3950181 i pitati Thurnera; mejl ne slati. Nema imena sa naših prostora.",
     vecKontaktirano: false,
   },
   {
@@ -679,7 +679,7 @@ const POSLOVI = [
     preporuka: 3,
     kununu: "https://www.kununu.com/at/search?q=Zodjak",
     provereno:
-      "13.11.2026 sa zodjakbau.at (početna, „Über uns“, sanacija buđi, kontakt, impresum) i evi.gv.at: „Ihre Sanierungsfirma in Graz … Seit über 15 Jahren in Graz und Graz-Umgebung“. Usluge: kompletna sanacija, stari objekti, stanovi, kupatila, suvi zid, pločice i „Schimmelsanierung: Ursachenanalyse, Trockenlegung und Sanierung aus einer Hand“. Na sajtu je i tekst „Wasserschaden in Graz: Sofortmaßnahmen und Bautrocknung“. Firmenbuch FN 401505z, od 2013, jedini vlasnik i direktor Zoran Djakovic. Oglasa i Karriere stranice nema.",
+      "07.12.2026: bez promena — impresum i kontakti isti. — 13.11.2026 sa zodjakbau.at (početna, „Über uns“, sanacija buđi, kontakt, impresum) i evi.gv.at: „Ihre Sanierungsfirma in Graz … Seit über 15 Jahren in Graz und Graz-Umgebung“. Usluge: kompletna sanacija, stari objekti, stanovi, kupatila, suvi zid, pločice i „Schimmelsanierung: Ursachenanalyse, Trockenlegung und Sanierung aus einer Hand“. Na sajtu je i tekst „Wasserschaden in Graz: Sofortmaßnahmen und Bautrocknung“. Firmenbuch FN 401505z, od 2013, jedini vlasnik i direktor Zoran Djakovic. Oglasa i Karriere stranice nema.",
     napomena:
       "NIJE čista firma za sanaciju šteta — to je firma za renoviranje, ali radi suvi zid, buđ i sanaciju posle vode, a on ima iskustvo sa rušenjem, suvim zidom i podovima. Na listi je zbog jezika: vlasnik ZORAN DJAKOVIC je po imenu verovatno naš čovek, pa razgovor može na našem jeziku. Firma radi „sa svojim timom i partnerskim firmama“, pa je broj zaposlenih nepoznat. Zvati direktno. Rezerva, slično kao Pleinimmo.",
     vecKontaktirano: false,
@@ -689,6 +689,99 @@ const POSLOVI = [
   // Domen kohlfuerst-bautrocknung.at više ne postoji (nema ni A ni MX zapisa, ne samo da je
   // sajt pao). Po Firmenbuch-u firma je prešla u Kohlfürst Immobilien-Invest GmbH
   // (Naglergasse 10, 8010 Graz) i više se ne bavi sanacijom. Nema šta da se zove.
+
+  {
+    id: "aibau-werndorf",
+    firma: "AI Bau & Sanierung GmbH",
+    pozicija: "Sanacija posle vode, sušenje objekata — bez oglasa, inicijativna prijava",
+    link: null,
+    kontakt: "Anes Džinić — direktor (i nosilac zanatske dozvole)",
+    kontaktNas: { ime: "Anes Džinić, Ibrahim „Ibro“ Sisić", uloga: "vlasnici i direktori", email: "office@aibaut.at", telefon: "+43 664 2302595" },
+    email: "office@aibaut.at",
+    telefon: "+43 664 2302595",
+    adresa: "Sensenwerkweg 28, 8402 Werndorf",
+    udaljenost: "~18 km",
+    preporuka: 3,
+    kununu: "https://www.kununu.com/at/search?q=AI+Bau+Sanierung",
+    provereno:
+      "07.12.2026 sa aibaut.at (impresum, „Über uns“, engleska stranica o sanaciji posle vode): direktori Anes Džinić i Ibrahim Sisić, Sensenwerkweg 28, 8402 Werndorf, +43 664 2302595, office@aibaut.at, Firmenbuch FN 667296 v (po broju — novija firma), dozvola za građevinskog izvođača. Engleska stranica nosi naslov „Water damage restoration & building drying in Graz“; na „Über uns“ sanacija posle vode se ne pominje. Sajt ima i verziju na BKS. Karriere stranice i oglasa nema.",
+    napomena:
+      "NOVA FIRMA. Građevinska firma koja nudi i sanaciju posle vode i sušenje objekata u Grazu. Oba vlasnika su po imenima naši ljudi, a sajt ima i verziju na našem jeziku — razgovor može na našem. Oglasa nema i veličina tima nije poznata: pozvati Anesa Džinića, reći da ima Belfor iskustvo u sušenju i sanaciji i pitati da li im treba neko. 18 km južno od Graza.",
+    vecKontaktirano: false,
+  },
+  {
+    id: "jobworld-graz",
+    firma: "JOB WORLD GmbH (agencija) — za neimenovanu firmu za sanaciju u Grazu",
+    pozicija: "Preko agencije, stalno zaposlenje kod klijenta: Bodenleger/Tischler Allrounder (od 3.050 €) · Fliesenleger/Maurer Allrounder (od 3.000 €) — Graz i okolina",
+    link: "https://www.job-world.at/index.php?target=jobinserat&job=25573212",
+    kontakt: "Werner Schrangl — agencija JOB WORLD",
+    email: "jobs@job-world.at",
+    telefon: "0664 53 90 705",
+    kontaktAlt: "Drugi oglas (Fliesenleger/Maurer): job-world.at/index.php?target=jobinserat&job=25633212 · sedište agencije: Wasserturmstraße 5, 4614 Marchtrenk",
+    adresa: "Mesto rada: Graz i okolina (klijent nije imenovan)",
+    udaljenost: "Graz",
+    preporuka: 3,
+    kununu: "https://www.kununu.com/at/search?q=Job+World",
+    provereno:
+      "07.12.2026 sa job-world.at: oba oglasa za Graz otvorena. „Bodenleger bzw. Tischler (Allrounder m/w/d) in Graz und Umgebung“, „Gute Entlohnung ab € 3.050,-- brutto/Monat“, „FESTANSTELLUNG“ kod klijenta — podovi, demontaža i montaža kuhinja, „Allround-Tätigkeiten in der Sanierung (z. B kleine Malerarbeiten, Rigipsen, Fliesenlegerarbeiten)“; traži završen zanat (podopolagač ili stolar), „Sehr gute Deutsch-Kenntnisse in Wort und Schrift“ i vozačku B. Drugi oglas (Fliesenleger/Maurer) od 3.000 €, isti uslovi. Datum objave nije naveden — na jobs.at stoje kao „vor 30+ T“, verovatno stariji od 13.11. Oglasi za Trocknungstechniker/Trocknungsmonteur (3.000–3.500 €) postoje samo za Beč/Korneuburg i Linz/Wels.",
+    napomena:
+      "NOVO. Agencija koja radi za firme za sanaciju; klijent u Grazu nije imenovan — PRE PRIJAVE pitati ko je, jer bi mogao biti BELFOR (kao kod Synergie). Plata je dobra i nudi se stalno zaposlenje kod klijenta, ali oba oglasa traže završen zanat i vrlo dobar pisani nemački. Pozvati Schrangla i pitati i da li neki klijent u Grazu traži Trocknungsmonteur-a — za Beč i Linz takve oglase imaju.",
+    vecKontaktirano: false,
+  },
+  {
+    id: "abwe-thal",
+    firma: "ABWE Sanierung & Management GmbH",
+    pozicija: "Leckortung, sušenje (estrih, izolacija, infracrveno), sanacija — bez oglasa, inicijativna prijava",
+    link: null,
+    kontakt: "Ing. J. Philipp Hansmann — vlasnik, sudski veštak",
+    email: "office@abwe.at",
+    telefon: "0664 10 10 947",
+    kontaktAlt: "Kancelarija: 0316 763 777 · ing.hansmann@a1business.at",
+    adresa: "Am Schlüsselhof 20, 8051 Graz/Thal",
+    udaljenost: "~8 km",
+    preporuka: 2,
+    kununu: "https://www.kununu.com/at/search?q=ABWE+Sanierung",
+    provereno:
+      "07.12.2026 sa abwe.at: usluge „Schadenanalyse, Leckortung, Installation, Entfeuchtung“ (merenje vlage, sušenje estriha i izolacionih slojeva, infracrveno sušenje) i sanacija. Vlasnik Ing. J. Philipp Hansmann, firma od 2001. Adresa, telefoni i mejlovi kao gore. Karriere stranice i oglasa nema.",
+    napomena:
+      "NOVA FIRMA. Mala firma tačno iz njegove oblasti: traženje curenja, sušenje posle vode i sanacija, na zapadnoj ivici Graza. Oglasa nema i tim je mali, pa je šansa manja — pozvati Hansmanna na mobilni i pitati da li im treba neko za sušenje. Nema imena sa naših prostora.",
+    vecKontaktirano: false,
+  },
+  {
+    id: "ulrich-immo-graz",
+    firma: "Dr. Ulrich Immobilien",
+    pozicija: "Allrounder:in für Instandhaltung + Sanierung — održavanje zgrada, Graz (od 2.400 € bruto, zanat nije obavezan)",
+    link: "https://jobs.ams.at/public/emps/jobs/9b5c6db1-add7-3244-90ed-5688dc0e9c1d",
+    kontakt: "Nema imena — uprava zgrada",
+    email: "hv@dui.at",
+    adresa: "Dürergasse 8, 8010 Graz",
+    udaljenost: "Graz",
+    preporuka: 2,
+    kununu: "https://www.kununu.com/at/search?q=Dr.+Ulrich+Immobilien",
+    provereno:
+      "07.12.2026 sa AMS-a (oglas otvoren u pretraživaču): objavljen 03.12.2026, Auftragsnr. 17424844, min. 2.400 € bruto mesečno uz spremnost na Überzahlung. Popravke i održavanje zgrada — zidarski, instalaterski i molerski radovi; „eine abgeschlossene Ausbildung ist jedoch keine Voraussetzung“. Prijava na hv@dui.at.",
+    napomena:
+      "NOVO. Nije firma za sanaciju šteta nego uprava zgrada koja traži majstora za održavanje i manje sanacije u Grazu. Plata je niža od firmi za sanaciju, ali zanat nije uslov i posao je u samom Grazu. Rezerva.",
+    vecKontaktirano: false,
+  },
+  {
+    id: "secosan-kirchberg",
+    firma: "SecoSan GmbH",
+    pozicija: "Sušenje posle vode, Leckortung, sanacija posle požara — bez konkretnog oglasa, prijava preko formulara",
+    link: "https://www.secosangmbh.at/karriere",
+    kontakt: "Bernd Rathgeb — direktor",
+    email: "office@secosangmbh.at",
+    telefon: "+43 3848 60288",
+    adresa: "Radersdorf 5, 8324 Kirchberg an der Raab (ostale lokacije: Eisenerz, Leoben)",
+    udaljenost: "~33 km",
+    preporuka: 2,
+    kununu: "https://www.kununu.com/at/search?q=SecoSan",
+    provereno:
+      "07.12.2026 sa secosangmbh.at: Karriere stranica ima opšti tekst i formular za prijavu (/karriere-formular), ali nijedan konkretan oglas. Usluge: sušenje posle vode, traženje curenja, sanacija posle požara, obračun direktno sa osiguranjem. Direktor Bernd Rathgeb.",
+    napomena:
+      "NOVA FIRMA, profil 1:1 (kao Belfor: voda, požar, curenje, rad za osiguranja), ali lokacija u Kirchberg-u an der Raab je malo dalje od 30 km istočno od Graza — treba auto. Konkretnog oglasa nema: prijava preko formulara na sajtu ili poziv Rathgebu.",
+    vecKontaktirano: false,
+  },
 
   // ── Već kontaktirano — ne prikazuje se u tabu "Aktivno" ──
   {
